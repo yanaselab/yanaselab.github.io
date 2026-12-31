@@ -1,22 +1,22 @@
 ---
 pagetitle: "Yanase Lab"
 listing:
-  id: latest-news
-  contents: posts
-  sort: "date desc"
-  type: default
-  max-items: 10
-  page-size: 10
-  fields: [image, date, title, description]
-  image-align: left
-  image-height: 76px
-  date-format: "YYYY.MM.DD"
-  categories: false
-  sort-ui: false
-  filter-ui: false
+  - id: latest-news
+    contents: news
+    sort: "date desc"
+    type: default
+    max-items: 10
+    page-size: 10
+    fields: [image, date, title, description]
+    image-align: left
+    image-height: 76px
+    date-format: "YYYY.MM.DD"
+    categories: false
+    sort-ui: false
+    filter-ui: false
 ---
-:::: {.grid .hero-section}
 
+:::: {.grid .hero-section}
 ::: {.g-col-12 .g-col-md-6}
 ::: {.eyebrow}
 Cell Biology of Protozoan Parasites
@@ -61,9 +61,9 @@ Department of Parasitology, National Institute of Infectious Diseases (NIID), Ja
 About the Lab
 :::
 
-Our group investigates the cellular architecture and life-cycle transitions of protozoan parasites. Our main research focuses on **adhesion–differentiation coupling in *Trypanosoma cruzi*** within the triatomine bug vector. We also study **meiosis in protozoan parasites**, as well as the **cell biology and drug discovery of pathogenic amoebae** such as *Naegleria fowleri*.
+Our group investigates the cellular architecture and life-cycle transitions of protozoan parasites. Our main research focuses on **adhesion–differentiation coupling in *Trypanosoma cruzi*** within the triatomine bug vector. We also study **meiosis in kinetoplastid parasites**, as well as the **cell biology and drug discovery of pathogenic amoebae** such as *Naegleria fowleri*.
 
-By integrating CRISPR/Cas9 genome editing, proteomics, super-resolution microscopy (including ultrastructure expansion microscopy, U-ExM), and 3D electron microscopy, we aim to uncover fundamental principles of protozoan biology.
+By integrating CRISPR/Cas9 genome editing, proteomics, super-resolution microscopy (including ultrastructure expansion microscopy, U-ExM), and 3D electron microscopy, we aim to uncover fundamental biological principles of protozoan parasites.
 
 [Explore our research →](research.qmd)
 :::

@@ -1,7 +1,7 @@
 ---
 title: "JST PRESTO (さきがけ) project launched"
 date: 2026-10-01
-image: ../images/news_presto.jpg
+image: ../images/news_presto.png
 description: "Our JST PRESTO project on Trypanosoma cruzi adhesion–differentiation coupling officially started."
 ---
 

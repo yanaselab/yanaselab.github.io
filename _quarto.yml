@@ -28,7 +28,7 @@ website:
     background: "#f7f8fa"
     border: true
     left: "© 2026 Yanase Lab"
-    right: "Department of Parasitology, NIID"
+    right: "Department of Parasitology, NIID, JIHS"
 
 format:
   html:

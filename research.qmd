@@ -26,10 +26,10 @@ Building on our discovery of **Kinetoplastid–Insect Adhesion Proteins (KIAPs)*
 :::
 
 ::: {.g-col-12 .g-col-md-5 .research-photo}
-![](images/research1.jpg)
+![](images/Research1.jpg)
 
 ::: {.photo-caption}
-Adhesion structure and life-cycle transition in kinetoplastid parasites.
+Life cycle of Trypanosoma cruzi
 :::
 :::
 
