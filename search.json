@@ -1,10 +1,73 @@
 [
   {
+    "objectID": "people.html",
+    "href": "people.html",
+    "title": "People",
+    "section": "",
+    "text": "Senior Research Scientist / Group Leader\nDepartment of Parasitology, National Institute of Infectious Diseases (NIID)\nI am a cell biologist fascinated by the unique cellular structures and survival strategies of parasitic protozoa. Prior to starting my group at NIID in April 2026, I conducted postdoctoral research at the University of Tsukuba, Oxford Brookes University, and the University of Nottingham.\n\nEmail: yanase.r [at] jihs.go.jp\nLinks: Google Scholar / ORCID / researchmap / GitHub"
+  },
+  {
+    "objectID": "people.html#career-education",
+    "href": "people.html#career-education",
+    "title": "People",
+    "section": "Career & Education",
+    "text": "Career & Education\n\n2026 – Present | Senior Research Scientist & Group Leader, National Institute of Infectious Diseases (NIID)\n2024 – 2026 | Research Associate / Fellow, University of Nottingham, UK\n2020 – 2024 | JSPS Overseas Research Fellow, Oxford Brookes University, UK\n2018 – 2020 | Postdoctoral Researcher, University of Tsukuba\n2018 | Ph.D. in Science, University of Hyogo"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "A complete and up-to-date list is also available on Google Scholar and ORCID."
+  },
+  {
+    "objectID": "publications.html#section",
+    "href": "publications.html#section",
+    "title": "Publications",
+    "section": "2026",
+    "text": "2026\n\n\nIdentification of kinetoplastid-insect adhesion proteins in Leishmania\n\n\nYanase R, et al.\n\n\nProceedings of the National Academy of Sciences (PNAS), 2026. DOI\n\n\n\n\nPlasmodium ARK1 regulates spindle formation during atypical mitosis and forms a divergent chromosomal passenger complex\n\n\nYanase R, et al.\n\n\nNature Communications, 2026. DOI"
+  },
+  {
+    "objectID": "publications.html#selected-earlier-publications",
+    "href": "publications.html#selected-earlier-publications",
+    "title": "Publications",
+    "section": "Selected Earlier Publications",
+    "text": "Selected Earlier Publications\n\n\nここに代表的な過去論文のタイトルを入れます\n\n\nYanase R, et al.\n\n\nJournal Name, Year. DOI"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Our laboratory focuses on three interconnected questions in protozoan cell biology.\n\n\n1. Parasite–Vector Adhesion & Differentiation\nHow parasites recognize and attach to insect vector tissues, and how physical adhesion triggers developmental transitions.\n\n\n2. Cell Architecture & Division\nMolecular mechanisms governing atypical mitosis, cytoskeleton organization, and organelle positioning in divergent eukaryotes.\n\n\n3. Pathogenic Free-Living Amoebae\nDiagnostic approaches and cell biology of pathogenic amoebae such as Naegleria fowleri."
+  },
+  {
+    "objectID": "ja.html",
+    "href": "ja.html",
+    "title": "日本語（ラボ紹介）",
+    "section": "",
+    "text": "国立感染症研究所（国立健康危機管理研究機構）寄生動物部にて、寄生性および自由生活性の原生生物を対象とした細胞生物学研究を行っています。\nクルーズトリパノソーマ（Trypanosoma cruzi）やリーシュマニアなどの寄生虫が、媒介昆虫や宿主の体内でどのように接着・分化・増殖するのかを、ゲノム編集（CRISPR/Cas9）や高解像度イメージング（電子顕微鏡・超解像顕微鏡）を用いて解き明かすことを目指しています。"
+  },
+  {
+    "objectID": "ja.html#メンバー共同研究の募集",
+    "href": "ja.html#メンバー共同研究の募集",
+    "title": "日本語（ラボ紹介）",
+    "section": "メンバー・共同研究の募集",
+    "text": "メンバー・共同研究の募集\n大学院生、ポスドク（学振PD等）、共同研究に関心のある方は、お気軽にメールにてご連絡ください。研究内容の見学やオンラインでの相談も歓迎しています。\n\n連絡先： yanase.r [at] jihs.go.jp\n所在地： 東京都新宿区戸山1-23-1 国立感染症研究所 寄生動物部"
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "yanaselab",
+    "title": "Yanase Lab",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+    "text": "Cell Biology & Parasitology\n\n\n\nWe investigate how parasitic protozoa sense, adhere to, and differentiate within their hosts and insect vectors, combining molecular genetics with high-resolution microscopy.\nDepartment of Parasitology, National Institute of Infectious Diseases (NIID), Tokyo, Japan.\nResearch Publications 日本語\n\n\n\n\n\n※ここに顕微鏡写真などの簡単なキャプションを入れます"
+  },
+  {
+    "objectID": "index.html#selected-news",
+    "href": "index.html#selected-news",
+    "title": "Yanase Lab",
+    "section": "Selected News",
+    "text": "Selected News\n\n2026.04 — Yanase Lab launched at the Department of Parasitology, National Institute of Infectious Diseases (NIID).\n2026.07 — Our paper on kinetoplastid–insect adhesion proteins was published in PNAS."
   },
   {
     "objectID": "about.html",
