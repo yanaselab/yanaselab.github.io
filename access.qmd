@@ -1,0 +1,59 @@
+---
+title: "Access"
+---
+
+::: {.grid style="align-items: start; margin-top: 1.5rem;"}
+
+::: {.g-col-12 .g-col-md-6}
+### Location
+
+**Yanase Lab**  
+Department of Parasitology  
+National Institute of Infectious Diseases (NIID)  
+Japan Institute for Health Security (JIHS)
+
+1-23-1 Toyama, Shinjuku-ku,  
+Tokyo 162-8640, Japan
+
+**所在地（日本語）**  
+〒162-8640 東京都新宿区戸山1-23-1  
+国立健康危機管理研究機構 国立感染症研究所 寄生動物部
+
+### Contact
+
+* **Email:** yanase.r [at] jihs.go.jp *(replace [at] with @)*
+
+::: {.soft-panel style="padding: 1.2rem 1.4rem; margin-top: 1.5rem;"}
+::: {.eyebrow}
+Nearest Stations
+:::
+
+* **Waseda Station（早稲田駅）**  
+  Tokyo Metro Tozai Line, Exit 2 — approx. 7–10 min walk
+* **Wakamatsu-kawada Station（若松河田駅）**  
+  Toei Oedo Line — approx. 10–12 min walk
+* **Nishi-Waseda Station（西早稲田駅）**  
+  Tokyo Metro Fukutoshin Line — approx. 12–15 min walk
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.map-frame}
+<iframe
+  src="https://www.google.com/maps?q=National+Institute+of+Infectious+Diseases+Toyama+Tokyo&output=embed"
+  width="100%"
+  height="420"
+  style="border:0;"
+  allowfullscreen=""
+  loading="lazy"
+  referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+:::
+
+::: {.photo-caption}
+National Institute of Infectious Diseases (Toyama Campus), Shinjuku-ku, Tokyo.  
+Please contact us in advance before visiting, as visitor registration is required at the entrance.
+:::
+:::
+
+:::

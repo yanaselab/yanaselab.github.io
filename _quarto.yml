@@ -16,6 +16,10 @@ website:
         text: People
       - href: publications.qmd
         text: Publications
+      - href: join.qmd
+        text: Join Us
+      - href: access.qmd
+        text: Access
       - href: ja.qmd
         text: 日本語
   page-footer:

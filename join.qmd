@@ -1,0 +1,42 @@
+---
+title: "Join Us"
+---
+
+We are looking for curious and motivated researchers and students interested in the cell biology of parasitic and free-living protozoa, genome editing, and advanced microscopy.
+
+::: {.soft-panel}
+::: {.eyebrow}
+Open Opportunities
+:::
+
+### Postdoctoral Fellows & Visiting Researchers
+We welcome inquiries from postdoctoral candidates interested in applying for fellowships (such as JSPS Postdoctoral Fellowships, international exchange programs, or external grants) as well as short- or long-term visiting scientists.
+
+### Graduate & Undergraduate Students
+Students interested in conducting research in our laboratory (e.g., as collaborating graduate students, research assistants, or interns) are welcome to reach out to discuss potential projects and affiliation arrangements.
+
+### Collaborations
+We actively collaborate with researchers worldwide on protozoan cell biology, parasite–vector interactions, CRISPR/Cas9 genome editing, and high-resolution imaging (EM / expansion microscopy).
+:::
+
+## How to Apply / Contact
+
+If you are interested in joining or visiting the lab, please contact **Ryuji Yanase** by email with:
+
+1. A brief description of your research interests and why you are interested in our lab
+2. Your CV (including a list of publications, if applicable)
+3. Contact information for 1–2 references (for postdoctoral applicants)
+
+* **Email:** yanase.r [at] jihs.go.jp *(replace [at] with @)*
+
+---
+
+::: {.soft-panel}
+::: {.eyebrow}
+日本語でのご案内
+:::
+
+当研究室では、寄生性・自由生活性の原生生物を対象とした細胞生物学研究に関心のあるポスドク（学振PD等の申請相談を含む）、大学院生、共同研究者を随時歓迎しています。ラボ見学やオンラインでのカジュアルな相談もお気軽にメールにてご連絡ください。
+
+[日本語のラボ紹介ページを見る →](ja.qmd)
+:::
