@@ -1,0 +1,16 @@
+---
+title: "Research"
+---
+
+Our laboratory focuses on three interconnected questions in protozoan cell biology.
+
+::: {.soft-panel}
+### 1. Parasite–Vector Adhesion & Differentiation
+How parasites recognize and attach to insect vector tissues, and how physical adhesion triggers developmental transitions.
+
+### 2. Cell Architecture & Division
+Molecular mechanisms governing atypical mitosis, cytoskeleton organization, and organelle positioning in divergent eukaryotes.
+
+### 3. Pathogenic Free-Living Amoebae
+Diagnostic approaches and cell biology of pathogenic amoebae such as *Naegleria fowleri*.
+:::

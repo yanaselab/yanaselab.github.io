@@ -1,0 +1,30 @@
+---
+title: "People"
+---
+
+::: {.grid style="align-items: start; margin-top: 1.5rem;"}
+
+::: {.g-col-12 .g-col-md-4 .profile-photo}
+![](images/profile.jpg)
+:::
+
+::: {.g-col-12 .g-col-md-8}
+### Ryuji Yanase, Ph.D.（梁瀬 隆二）
+**Senior Research Scientist / Group Leader**  
+Department of Parasitology, National Institute of Infectious Diseases (NIID)
+
+I am a cell biologist fascinated by the unique cellular structures and survival strategies of parasitic protozoa. Prior to starting my group at NIID in April 2026, I conducted postdoctoral research at the University of Tsukuba, Oxford Brookes University, and the University of Nottingham.
+
+* **Email:** yanase.r [at] jihs.go.jp
+* **Links:** [Google Scholar](#) / [ORCID](#) / [researchmap](#) / [GitHub](https://github.com/yanaselab)
+:::
+
+:::
+
+## Career & Education
+
+* **2026 – Present** | Senior Research Scientist & Group Leader, National Institute of Infectious Diseases (NIID)
+* **2024 – 2026** | Research Associate / Fellow, University of Nottingham, UK
+* **2020 – 2024** | JSPS Overseas Research Fellow, Oxford Brookes University, UK
+* **2018 – 2020** | Postdoctoral Researcher, University of Tsukuba
+* **2018** | Ph.D. in Science, University of Hyogo

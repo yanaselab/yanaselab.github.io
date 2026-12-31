@@ -1,7 +1,44 @@
 ---
-title: "yanaselab"
+pagetitle: "Yanase Lab"
 ---
 
-This is a Quarto website.
+::: {.grid .hero-section}
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+::: {.g-col-12 .g-col-md-6}
+::: {.eyebrow}
+Cell Biology & Parasitology
+:::
+
+# Yanase Lab {.hero-title}
+
+We investigate how parasitic protozoa sense, adhere to, and differentiate within their hosts and insect vectors, combining molecular genetics with high-resolution microscopy.
+
+Department of Parasitology, National Institute of Infectious Diseases (NIID), Tokyo, Japan.
+
+[Research](research.qmd){.btn-subtle} [Publications](publications.qmd){.btn-subtle} [日本語](ja.qmd){.btn-subtle}
+:::
+
+::: {.g-col-12 .g-col-md-6 .hero-photo}
+![](images/hero.jpg)
+
+::: {.photo-caption}
+※ここに顕微鏡写真などの簡単なキャプションを入れます
+:::
+:::
+
+:::
+
+::: {.soft-panel}
+::: {.eyebrow}
+About the Lab
+:::
+
+Our group studies the cellular architecture and life-cycle transitions of parasitic and free-living protozoa, including *Trypanosoma cruzi*, *Leishmania*, and pathogenic amoebae. By integrating CRISPR/Cas9 genome editing, electron microscopy, and super-resolution imaging, we aim to uncover fundamental principles of protozoan biology.
+
+[Meet the PI & Lab →](people.qmd)
+:::
+
+## Selected News
+
+* **2026.04** — Yanase Lab launched at the Department of Parasitology, National Institute of Infectious Diseases (NIID).
+* **2026.07** — Our paper on kinetoplastid–insect adhesion proteins was published in *PNAS*.

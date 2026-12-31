@@ -1,0 +1,45 @@
+---
+title: "Publications"
+---
+
+A complete and up-to-date list is also available on [Google Scholar](#) and [ORCID](#).
+
+## 2026
+
+::: {.pub-item}
+::: {.pub-title}
+Identification of kinetoplastid-insect adhesion proteins in *Leishmania*
+:::
+::: {.pub-authors}
+**Yanase R**, et al.
+:::
+::: {.pub-journal}
+*Proceedings of the National Academy of Sciences (PNAS)*, 2026. [DOI](#)
+:::
+:::
+
+::: {.pub-item}
+::: {.pub-title}
+*Plasmodium* ARK1 regulates spindle formation during atypical mitosis and forms a divergent chromosomal passenger complex
+:::
+::: {.pub-authors}
+**Yanase R**, et al.
+:::
+::: {.pub-journal}
+*Nature Communications*, 2026. [DOI](#)
+:::
+:::
+
+## Selected Earlier Publications
+
+::: {.pub-item}
+::: {.pub-title}
+ここに代表的な過去論文のタイトルを入れます
+:::
+::: {.pub-authors}
+**Yanase R**, et al.
+:::
+::: {.pub-journal}
+*Journal Name*, Year. [DOI](#)
+:::
+:::
