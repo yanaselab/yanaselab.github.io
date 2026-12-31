@@ -22,7 +22,7 @@ Department of Parasitology, National Institute of Infectious Diseases (NIID), To
 ![](images/hero.jpg)
 
 ::: {.photo-caption}
-※ここに顕微鏡写真などの簡単なキャプションを入れます
+
 :::
 :::
 

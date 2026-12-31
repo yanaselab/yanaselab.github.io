@@ -2,44 +2,146 @@
 title: "Publications"
 ---
 
-A complete and up-to-date list is also available on [Google Scholar](#) and [ORCID](#).
+A complete and up-to-date list is available on [researchmap](https://researchmap.jp/ryanase).
 
 ## 2026
 
-::: {.pub-item}
-::: {.pub-title}
-Identification of kinetoplastid-insect adhesion proteins in *Leishmania*
-:::
-::: {.pub-authors}
-**Yanase R**, et al.
-:::
-::: {.pub-journal}
-*Proceedings of the National Academy of Sciences (PNAS)*, 2026. [DOI](#)
-:::
-:::
+<div class="pub-item">
+<div class="pub-title">Ultrastructural dynamics of basal bodies during microgamete formation and fertilisation in Plasmodium</div>
+<div class="pub-authors">Molly Hair, <strong>Ryuji Yanase</strong>, David J P Ferguson, Declan Brady, Richard John Wheeler, Rita Tewari, Sue Vaughan</div>
+<div class="pub-journal"><em>bioRxiv</em>, 2026 <a href="https://doi.org/10.64898/2026.09.06.749571" target="_blank" rel="noopener">[DOI]</a></div>
+</div>
 
-::: {.pub-item}
-::: {.pub-title}
-*Plasmodium* ARK1 regulates spindle formation during atypical mitosis and forms a divergent chromosomal passenger complex
-:::
-::: {.pub-authors}
-**Yanase R**, et al.
-:::
-::: {.pub-journal}
-*Nature Communications*, 2026. [DOI](#)
-:::
-:::
+<div class="pub-item">
+<div class="pub-title">Identification of a conserved gene family with an essential role in &lt;i&gt;Leishmania&lt;/i&gt; parasite–insect vector adhesion</div>
+<div class="pub-authors">Barrack O. Owino, <strong>Ryuji Yanase</strong>, Katerina Pruzinova, Helen Farr, Yaimie Lopez, Alan O. Marron, Sue Vaughan, Petr Volf, Jack D. Sunter</div>
+<div class="pub-journal"><em>Proceedings of the National Academy of Sciences</em>, 123(30), 2026 <a href="https://doi.org/10.1073/pnas.2603653123" target="_blank" rel="noopener">[DOI]</a></div>
+</div>
 
-## Selected Earlier Publications
+<div class="pub-item">
+<div class="pub-title">A divergent Plasmodium NEK4 acts as a key regulator driving the early events of meiosis</div>
+<div class="pub-authors"><strong>Ryuji Yanase</strong>, Molly Hair, Mohammad Zeeshan, David J. P. Ferguson, Declan Brady, Carla Pasquarello, Andrew Bottrill, Suhani Bhanvadia, Armund Neal, Eelco C. Tromer, Karine G. Le Roch, Alexandre Hainard, Anthony A. Holder, Sue Vaughan, David S. Guttery, Rita Tewari</div>
+<div class="pub-journal"><em>Nature Communications</em>, 17(1), 2026 <a href="https://doi.org/10.1038/s41467-026-73169-y" target="_blank" rel="noopener">[DOI]</a></div>
+</div>
 
-::: {.pub-item}
-::: {.pub-title}
-ここに代表的な過去論文のタイトルを入れます
-:::
-::: {.pub-authors}
-**Yanase R**, et al.
-:::
-::: {.pub-journal}
-*Journal Name*, Year. [DOI](#)
-:::
-:::
+<div class="pub-item">
+<div class="pub-title">Plasmodium ARK1 regulates spindle formation during atypical mitosis and forms a divergent chromosomal passenger complex</div>
+<div class="pub-authors">Annu Nagar, <strong>Ryuji Yanase</strong>, Mohammad Zeeshan, David J. P. Ferguson, Steven Abel, Sarah L. Pashley, Akancha Mishra, Anthonius Eze, Edward Rea, Declan Brady, Andrew R. Bottrill, Sue Vaughan, Karine G. Le Roch, David S. Guttery, Anthony A. Holder, Eelco C. Tromer, Pushkar Sharma, Rita Tewari</div>
+<div class="pub-journal"><em>Nature Communications</em>, 2026 <a href="https://doi.org/10.1038/s41467-026-69460-7" target="_blank" rel="noopener">[DOI]</a></div>
+</div>
+
+## 2025
+
+<div class="pub-item">
+<div class="pub-title">The photophobic response in the apusomonad Podomonas kaiyoae is mediated by coordination of cilia and actin filaments</div>
+<div class="pub-authors">Aika Shibata, Chiaki Yamamoto, Yuma Tani, <strong>Ryuji Yanase</strong>, Kogiku Shiba, Yu Sato, Akinori Yabuki, Kazuo Inaba</div>
+<div class="pub-journal"><em>Communications Biology</em>, 2025 <a href="https://doi.org/10.1038/s42003-025-09209-y" target="_blank" rel="noopener">[DOI]</a></div>
+</div>
+
+<div class="pub-item">
+<div class="pub-title">Midgut and stomodeal valve attachment of Leishmania in sand flies</div>
+<div class="pub-authors">Petr Volf, Katerina Pruzinova, <strong>Ryuji Yanase</strong>, Jack D. Sunter</div>
+<div class="pub-journal"><em>Trends in Parasitology</em>, 2025 <a href="https://doi.org/10.1016/j.pt.2025.06.017" target="_blank" rel="noopener">[DOI]</a></div>
+</div>
+
+<div class="pub-item">
+<div class="pub-title">Dpcd Induces Hydrocephalus Because of Partial Defects in the Inner Dynein Arms, With Abnormal Ciliary Motility</div>
+<div class="pub-authors">Taiki Yamamoto, Kazuhito Takeuchi, Yuichi Nagata, Akihiro Mizuno, Hideyuki Harada, Takayuki Ishikawa, Sachi Maeda, Fumiharu Ohka, <strong>Ryuji Yanase</strong>, Kogiku Shiba, Hironori Ueno, Kazuo Inaba, Ryuta Saito</div>
+<div class="pub-journal"><em>Cytoskeleton</em>, 2025 <a href="https://doi.org/10.1002/cm.70012" target="_blank" rel="noopener">[DOI]</a></div>
+</div>
+
+<div class="pub-item">
+<div class="pub-title">Discovery of a novel flagellar filament system underpinning Leishmania adhesion to surfaces</div>
+<div class="pub-authors">Barrack O. Owino, <strong>Ryuji Yanase</strong>, Alan O. Marron, Flavia Moreira-Leite, Sue Vaughan, Jack D. Sunter</div>
+<div class="pub-journal"><em>Current Biology</em>, 35(12), 2837–2847.e4, 2025 <a href="https://doi.org/10.1016/j.cub.2025.04.064" target="_blank" rel="noopener">[DOI]</a></div>
+</div>
+
+<div class="pub-item">
+<div class="pub-title">A novel SUN1-ALLAN complex coordinates segregation of the bipartite MTOC across the nuclear envelope during rapid closed mitosis in Plasmodium berghei</div>
+<div class="pub-authors">Mohammad Zeeshan, Igor Blatov, <strong>Ryuji Yanase</strong>, David JP Ferguson, Sarah L Pashley, Zeinab Chahine, Yoshiki Yamaryo-Botté, Akancha Mishra, Baptiste Marche, Suhani Bhanvadia, Molly Hair, Sagar Batra, Robert Markus, Declan Brady, Andrew R Bottrill, Sue Vaughan, Cyrille Y Botté, Karine G Le Roch, Anthony A Holder, Eelco Tromer, Rita Tewari</div>
+<div class="pub-journal"><em>eLife</em>, 2025 <a href="https://doi.org/10.7554/eLife.106537.2" target="_blank" rel="noopener">[DOI]</a></div>
+</div>
+
+<div class="pub-item">
+<div class="pub-title">Divergent &lt;i&gt;Plasmodium&lt;/i&gt; kinases drive MTOC, kinetochore and axoneme organisation in male gametogenesis</div>
+<div class="pub-authors"><strong>Ryuji Yanase</strong>, Mohammad Zeeshan, David JP Ferguson, Robert Markus, Declan Brady, Andrew R Bottrill, Anthony A Holder, David S Guttery, Rita Tewari</div>
+<div class="pub-journal"><em>Life Science Alliance</em>, 8(6), e202403056, 2025 <a href="https://doi.org/10.26508/lsa.202403056" target="_blank" rel="noopener">[DOI]</a></div>
+</div>
+
+## 2024
+
+<div class="pub-item">
+<div class="pub-title">Discovery of essential kinetoplastid-insect adhesion proteins and their function in Leishmania-sand fly interactions</div>
+<div class="pub-authors"><strong>Ryuji Yanase</strong>, Katerina Pruzinova, Barrack O. Owino, Edward Rea, Flávia Moreira-Leite, Atsushi Taniguchi, Shigenori Nonaka, Jovana Sádlová, Barbora Vojtkova, Petr Volf, Jack D. Sunter</div>
+<div class="pub-journal"><em>Nature Communications</em>, 2024 <a href="https://doi.org/10.1038/s41467-024-51291-z" target="_blank" rel="noopener">[DOI]</a></div>
+</div>
+
+<div class="pub-item">
+<div class="pub-title">Leishmania profilin interacts with actin through an unusual structural mechanism to control cytoskeletal dynamics in parasites</div>
+<div class="pub-authors">Andrea Vizcaíno-Castillo, Tommi Kotila, Konstantin Kogan, <strong>Ryuji Yanase</strong>, Juna Como, Lina Antenucci, Alphee Michelot, Jack D. Sunter, Pekka Lappalainen</div>
+<div class="pub-journal"><em>Journal of Biological Chemistry</em>, 2024 <a href="https://doi.org/10.1016/j.jbc.2024.105740" target="_blank" rel="noopener">[DOI]</a></div>
+</div>
+
+<div class="pub-item">
+<div class="pub-title">Whole cell reconstructions of Leishmania mexicana through the cell cycle</div>
+<div class="pub-authors">Molly Hair, <strong>Ryuji Yanase</strong>, Flávia Moreira-Leite, Richard John Wheeler, Jovana Sádlová, Petr Volf, Sue Vaughan, Jack Daniel Sunter</div>
+<div class="pub-journal"><em>PLOS Pathogens</em>, 20(2), e1012054, 2024 <a href="https://doi.org/10.1371/journal.ppat.1012054" target="_blank" rel="noopener">[DOI]</a></div>
+</div>
+
+## 2023
+
+<div class="pub-item">
+<div class="pub-title">Formation and three-dimensional architecture of Leishmania adhesion in the sand fly vector</div>
+<div class="pub-authors"><strong>Ryuji Yanase</strong>, Flávia Moreira-Leite, Edward Rea, Lauren Wilburn, Jovana Sádlová, Barbora Vojtkova, Katerina Pružinová, Atsushi Taniguchi, Shigenori Nonaka, Petr Volf, Jack D Sunter</div>
+<div class="pub-journal"><em>eLife</em>, 2023 <a href="https://doi.org/10.7554/eLife.84552" target="_blank" rel="noopener">[DOI]</a></div>
+</div>
+
+## 2022
+
+<div class="pub-item">
+<div class="pub-title">A New Species of Acoela Possessing a Middorsal Appendage with a Possible Sensory Function</div>
+<div class="pub-authors">Masashi Asai, Hideyuki Miyazawa, <strong>Ryuji Yanase</strong>, Kazuo Inaba, Hiroaki Nakano</div>
+<div class="pub-journal"><em>Zoological Science</em>, 39(1), 2022 <a href="https://doi.org/10.2108/zs210058" target="_blank" rel="noopener">[DOI]</a></div>
+</div>
+
+## 2020
+
+<div class="pub-item">
+<div class="pub-title">Nexin-Dynein regulatory complex component DRC7 but not FBXL13 is required for sperm flagellum formation and male fertility in mice</div>
+<div class="pub-authors">Akane Morohoshi, Haruhiko Miyata, Keisuke Shimada, Kaori Nozawa, Takafumi Matsumura, <strong>Ryuji Yanase</strong>, Kogiku Shiba, Kazuo Inaba, Masahito Ikawa</div>
+<div class="pub-journal"><em>PLOS Genetics</em>, 16(1), 2020 <a href="https://doi.org/10.1371/journal.pgen.1008585" target="_blank" rel="noopener">[DOI]</a></div>
+</div>
+
+<div class="pub-item">
+<div class="pub-title">Role for the flagellum attachment zone in Leishmania anterior cell tip morphogenesis</div>
+<div class="pub-authors">Halliday, C., <strong>Yanase, R.</strong>, Catta-Preta, C.M.C., Moreira-Leite, F., Myskova, J., Pruzinova, K., Volf, P., Mottram, J.C., Sunter, J.D.</div>
+<div class="pub-journal"><em>PLoS Pathogens</em>, 16(10), 2020 <a href="https://doi.org/10.1371/journal.ppat.1008494" target="_blank" rel="noopener">[DOI]</a></div>
+</div>
+
+## 2019
+
+<div class="pub-item">
+<div class="pub-title">Calaxin is required for cilia-driven determination of vertebrate laterality</div>
+<div class="pub-authors">Keita Sasaki, Kogiku Shiba, Akihiro Nakamura, Natsuko Kawano, Yuhkoh Satouh, Hiroshi Yamaguchi, Motohiro Morikawa, Daisuke Shibata, <strong>Ryuji Yanase</strong>, Kei Jokura, Mami Nomura, Mami Miyado, Shuji Takada, Hironori Ueno, Shigenori Nonaka, Tadashi Baba, Masahito Ikawa, Masahide Kikkawa, Kenji Miyado, Kazuo Inaba</div>
+<div class="pub-journal"><em>Communications Biology</em>, 2(1), 2019 <a href="https://doi.org/10.1038/s42003-019-0462-y" target="_blank" rel="noopener">[DOI]</a></div>
+</div>
+
+<div class="pub-item">
+<div class="pub-title">Leishmania flagellum attachment zone is critical for flagellar pocket shape, development in the sand fly, and pathogenicity in the host</div>
+<div class="pub-authors">Jack D. Sunter, <strong>Ryuji Yanase</strong>, Ziyin Wang, Carolina Moura Costa Catta-Preta, Flavia Moreira-Leite, Jitka Myskova, Katerina Pruzinova, Petr Volf, Jeremy C. Mottram, Keith Gull</div>
+<div class="pub-journal"><em>Proceedings of the National Academy of Sciences</em>, 116(13), 6351–6360, 2019 <a href="https://doi.org/10.1073/pnas.1812462116" target="_blank" rel="noopener">[DOI]</a></div>
+</div>
+
+<div class="pub-item">
+<div class="pub-title">Microtubule stabilizer reveals requirement of Ca2+-dependent conformational changes of microtubules for rapid coiling of haptonema in haptophyte algae</div>
+<div class="pub-authors">Mami Nomura, Kohei Atsuji, Keiko Hirose, Kogiku Shiba, <strong>Ryuji Yanase</strong>, Takeshi Nakayama, Ken-ichiro Ishida, Kazuo Inaba</div>
+<div class="pub-journal"><em>Biology Open</em>, 8(2), 2019 <a href="https://doi.org/10.1242/bio.036590" target="_blank" rel="noopener">[DOI]</a></div>
+</div>
+
+## 2018
+
+<div class="pub-item">
+<div class="pub-title">The neck deformation of Lacrymaria olor depending upon cell states</div>
+<div class="pub-authors"><strong>Ryuji Yanase</strong>, Yukinori Nishigami, Masatoshi Ichikawa, Tohru Yoshihisa, Seiji Sonobe</div>
+<div class="pub-journal"><em>Journal of Protistology</em>, 2018 <a href="https://doi.org/10.18980/jop.e001" target="_blank" rel="noopener">[DOI]</a></div>
+</div>
