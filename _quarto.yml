@@ -2,20 +2,32 @@ project:
   type: website
 
 website:
-  title: "yanaselab"
+  title: "Yanase Lab"
   navbar:
-    left:
+    background: "#ffffff"
+    foreground: "#1f2937"
+    border: true
+    right:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: research.qmd
+        text: Research
+      - href: people.qmd
+        text: People
+      - href: publications.qmd
+        text: Publications
+      - href: ja.qmd
+        text: 日本語
+  page-footer:
+    background: "#f7f8fa"
+    border: true
+    left: "© 2026 Yanase Lab"
+    right: "Department of Parasitology, NIID"
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: cosmo
     css: styles.css
-    toc: true
-
-
-
+    toc: false
+    grid:
+      body-width: 960px
