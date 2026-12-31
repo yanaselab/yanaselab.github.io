@@ -163,3 +163,77 @@ h2 {
   background-color: var(--bg-soft);
   line-height: 0;
 }
+/* 研究テーマカード（白ベース＋細い枠線） */
+.research-card {
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 1.6rem 1.8rem;
+  margin-bottom: 1.4rem;
+}
+
+.research-card-main {
+  background-color: var(--bg-soft);
+  border: 1px solid #d1d5db;
+}
+
+.research-card h3 {
+  margin-top: 0.4rem;
+  margin-bottom: 0.8rem;
+  font-size: 1.2rem;
+}
+
+/* 控えめなタグ（Main Focus / 研究費名など） */
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.4rem;
+}
+
+.tag-pill {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  padding: 0.18rem 0.65rem;
+  border-radius: 999px;
+  background-color: #eef0f4;
+  color: var(--accent);
+  border: 1px solid var(--border-subtle);
+}
+
+.tag-pill-primary {
+  background-color: #1f2937;
+  color: #ffffff;
+  border-color: #1f2937;
+}
+
+/* 研究費・受賞のリスト */
+.info-item {
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.info-item:last-child {
+  border-bottom: none;
+}
+
+.info-title {
+  font-weight: 600;
+  color: #111827;
+}
+
+.info-meta {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-top: 0.15rem;
+}
+
+/* 研究写真の枠 */
+.research-photo img {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid var(--border-subtle);
+  object-fit: cover;
+}
