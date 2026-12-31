@@ -2,15 +2,144 @@
 title: "Research"
 ---
 
-Our laboratory focuses on three interconnected questions in protozoan cell biology.
+Our laboratory explores how protozoan parasites build specialized cellular structures to adhere, differentiate, and reproduce across changing host and vector environments.
+
+---
+
+## Research Themes
+
+::::: {.research-card .research-card-main}
+:::: {.grid style="align-items: center;"}
+
+::: {.g-col-12 .g-col-md-7}
+::: {.tag-row}
+[Main Focus]{.tag-pill .tag-pill-primary}
+[JST PRESTO]{.tag-pill}
+[JSPS KAKENHI]{.tag-pill}
+:::
+
+### 1. Parasite–Vector Adhesion and Differentiation in *Trypanosoma cruzi*
+
+*Trypanosoma cruzi*, the causative agent of Chagas disease, must adhere to the hindgut epithelium of its triatomine bug vector to differentiate into the human-infective metacyclic trypomastigote stage. How physical adhesion is established and triggers cellular differentiation (**adhesion–differentiation coupling**) remains largely unknown.
+
+Building on our discovery of **Kinetoplastid–Insect Adhesion Proteins (KIAPs)** in *Leishmania* (*eLife* 2023; *Nat Commun* 2024; *PNAS* 2026), we investigate the ultrastructure, conserved adhesion machinery, and signaling pathways governing *T. cruzi* attachment and life-cycle progression inside the vector.
+:::
+
+::: {.g-col-12 .g-col-md-5 .research-photo}
+![](images/research1.jpg)
+
+::: {.photo-caption}
+Adhesion structure and life-cycle transition in kinetoplastid parasites.
+:::
+:::
+
+::::
+:::::
+
+::::: {.research-card}
+:::: {.grid style="align-items: center;"}
+
+::: {.g-col-12 .g-col-md-7}
+::: {.tag-row}
+[Cell Division & Evolution]{.tag-pill}
+[Trypanosoma / Plasmodium]{.tag-pill}
+:::
+
+### 2. Meiosis and Sexual Reproduction in Protozoan Parasites
+
+Sexual reproduction and meiotic recombination drive genetic diversity and adaptation in protozoan parasites, yet their mechanisms diverge substantially from canonical model eukaryotes.
+
+Following our studies on divergent kinases (NEK4, ARK1) and MTOC dynamics during atypical mitosis and early meiosis in *Plasmodium* (*Nat Commun* 2026), we are elucidating the spatiotemporal dynamics and molecular basis of **meiosis and genetic exchange in *Trypanosoma cruzi*** and related kinetoplastids.
+:::
+
+::: {.g-col-12 .g-col-md-5 .research-photo}
+![](images/research2.jpg)
+
+::: {.photo-caption}
+Early meiotic MTOC dynamics and microtubule organization visualized by U-ExM.
+:::
+:::
+
+::::
+:::::
+
+::::: {.research-card}
+:::: {.grid style="align-items: center;"}
+
+::: {.g-col-12 .g-col-md-7}
+::: {.tag-row}
+[JST LOTUS Programme]{.tag-pill}
+[International Collaboration]{.tag-pill}
+:::
+
+### 3. Cell Biology and Drug Discovery for *Naegleria fowleri*
+
+Pathogenic free-living amoebae—particularly *Naegleria fowleri* (the causative agent of fatal primary amoebic meningoencephalitis)—pose severe clinical challenges with limited therapeutic options.
+
+Through the **JST LOTUS Programme** bilateral collaboration with **BITS, Pilani (India)**, we study the divergent mitotic machinery (including mitotic tubulin) of *Naegleria fowleri* and pursue evolution-guided discovery of selective anti-amoebic compounds, alongside diagnostic reference work at NIID.
+:::
+
+::: {.g-col-12 .g-col-md-5 .research-photo}
+![](images/research3.jpg)
+
+::: {.photo-caption}
+Cell biology and target-guided drug discovery against *Naegleria fowleri*.
+:::
+:::
+
+::::
+:::::
+
+---
+
+## Core Approaches
 
 ::: {.soft-panel}
-### 1. Parasite–Vector Adhesion & Differentiation
-How parasites recognize and attach to insect vector tissues, and how physical adhesion triggers developmental transitions.
+* **High-Resolution & 3D Imaging:** Ultrastructure expansion microscopy (U-ExM), fluorescence live-cell imaging, serial block-face scanning electron microscopy (SBF-SEM), and electron tomography.
+* **Molecular Genetics:** CRISPR/Cas9-T7RNAP genome editing, endogenous fluorescent tagging, and functional knockout screens.
+* **Proteomics & Vector Biology:** Comparative and phosphoproteomics coupled with insect vector rearing and infection analyses.
+:::
 
-### 2. Cell Architecture & Division
-Molecular mechanisms governing atypical mitosis, cytoskeleton organization, and organelle positioning in divergent eukaryotes.
+---
 
-### 3. Pathogenic Free-Living Amoebae
-Diagnostic approaches and cell biology of pathogenic amoebae such as *Naegleria fowleri*.
+## Funding & Grants
+
+::: {.info-item}
+::: {.info-title}
+JST PRESTO (さきがけ) — Principal Investigator
+:::
+::: {.info-meta}
+2026 – Present | Japan Science and Technology Agency (JST)  
+Spatiotemporal control mechanisms of protozoan diversification driven by *Trypanosoma cruzi*–vector adhesion
+:::
+:::
+
+::: {.info-item}
+::: {.info-title}
+JST LOTUS Programme — Principal Investigator (Japan Side)
+:::
+::: {.info-meta}
+2026 – 2027 | Japan Science and Technology Agency (JST) | Collaboration with BITS, Pilani (India)  
+Evolution-guided drug discovery targeting mitotic tubulin in *Naegleria fowleri*
+:::
+:::
+
+::: {.info-item}
+::: {.info-title}
+JSPS KAKENHI — Grant-in-Aid for Research Activity Start-up (研究活動スタート支援)
+:::
+::: {.info-meta}
+2026 – Present | Japan Society for the Promotion of Science (JSPS)  
+Establishing a molecular research platform to elucidate adhesion–differentiation coupling in *Trypanosoma cruzi*
+:::
+:::
+
+::: {.info-item}
+::: {.info-title}
+Joint Research Grant, National Research Center for Protozoan Diseases (NRCPD)
+:::
+::: {.info-meta}
+FY2026 | Obihiro University of Agriculture and Veterinary Medicine  
+Comparative analysis of insect-vector adhesion proteins across *Trypanosoma* and *Leishmania*
+:::
 :::

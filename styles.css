@@ -13,27 +13,27 @@ body {
   font-family: 'Inter', 'Noto Sans JP', sans-serif;
   color: var(--text-main);
   background-color: var(--bg-white);
-  line-height: 1.8;
-  font-size: 15.5px;
+  line-height: 1.75;
+  font-size: 15px;
 }
 
 /* ナビゲーションバー */
 .navbar {
-  padding-top: 1rem;
-  padding-bottom: 1rem;
+  padding-top: 0.95rem;
+  padding-bottom: 0.95rem;
   border-bottom: 1px solid var(--border-subtle) !important;
 }
 
 .navbar-brand {
   font-weight: 700;
   letter-spacing: -0.02em;
-  font-size: 1.15rem;
+  font-size: 1.12rem;
 }
 
 .nav-link {
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   font-weight: 500;
-  margin-left: 0.6rem;
+  margin-left: 0.55rem;
 }
 
 /* 見出し */
@@ -44,8 +44,8 @@ h1, h2, h3 {
 }
 
 h2 {
-  font-size: 1.35rem;
-  margin-top: 2.5rem;
+  font-size: 1.3rem;
+  margin-top: 2.6rem;
   margin-bottom: 1rem;
   padding-bottom: 0.4rem;
   border-bottom: 1px solid var(--border-subtle);
@@ -53,24 +53,38 @@ h2 {
 
 /* 小さなカテゴリラベル */
 .eyebrow {
-  font-size: 0.78rem;
+  font-size: 0.74rem;
   font-weight: 600;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.09em;
   text-transform: uppercase;
   color: var(--text-muted);
-  margin-bottom: 0.6rem;
+  margin-bottom: 0.5rem;
 }
 
-/* トップページの2カラム・ヒーロー */
+/* トップページのヒーロー（スタイリッシュに引き締め） */
 .hero-section {
-  padding: 2.5rem 0 2rem 0;
+  padding: 2rem 0 1.6rem 0;
   align-items: center;
 }
 
 .hero-title {
-  font-size: 2.1rem;
-  line-height: 1.25;
-  margin-bottom: 1rem;
+  font-size: 1.85rem;
+  line-height: 1.2;
+  margin-top: 0.2rem;
+  margin-bottom: 0.75rem;
+}
+
+.hero-lead {
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: #374151;
+  margin-bottom: 0.65rem;
+}
+
+.hero-affiliation {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  margin-bottom: 1.1rem;
 }
 
 .hero-photo img {
@@ -78,53 +92,242 @@ h2 {
   border-radius: 10px;
   border: 1px solid var(--border-subtle);
   object-fit: cover;
+  display: block;
 }
 
 .photo-caption {
   font-size: 0.8rem;
   color: var(--text-muted);
-  margin-top: 0.5rem;
+  margin-top: 0.45rem;
 }
 
-/* 薄グレーの柔らかいパネル */
+/* 薄グレーのパネル */
 .soft-panel {
   background-color: var(--bg-soft);
   border: 1px solid var(--border-subtle);
   border-radius: 12px;
-  padding: 1.8rem 2rem;
-  margin: 2rem 0;
+  padding: 1.6rem 1.8rem;
+  margin: 1.8rem 0;
 }
 
 /* 控えめなボタン */
 .btn-subtle {
   display: inline-block;
-  padding: 0.5rem 1.1rem;
-  margin-right: 0.5rem;
-  margin-top: 0.5rem;
+  padding: 0.42rem 0.95rem;
+  margin-right: 0.45rem;
+  margin-top: 0.35rem;
   border-radius: 6px;
   border: 1px solid #d1d5db;
   background-color: var(--bg-white);
   color: var(--text-main);
   text-decoration: none;
-  font-size: 0.88rem;
+  font-size: 0.85rem;
   font-weight: 500;
-  transition: background-color 0.15s ease;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
 }
 
 .btn-subtle:hover {
   background-color: var(--bg-soft);
+  border-color: #9ca3af;
   color: #111827;
 }
 
-/* プロフィール写真 */
+/* SNS・学術プロフィールリンク */
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 1rem;
+}
+
+.social-link {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  background-color: var(--bg-soft);
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  padding: 0.22rem 0.65rem;
+  text-decoration: none;
+  transition: all 0.15s ease;
+}
+
+.social-link:hover {
+  color: #111827;
+  border-color: #cbd5e1;
+  background-color: #eef0f4;
+}
+
+/* Selected News（サムネイル写真＋リンク対応） */
+.news-item {
+  display: flex;
+  gap: 1.1rem;
+  align-items: flex-start;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.news-item:last-child {
+  border-bottom: none;
+}
+
+.news-thumb {
+  flex: 0 0 84px;
+  width: 84px;
+}
+
+.news-thumb p {
+  margin: 0;
+}
+
+.news-thumb img {
+  width: 84px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 7px;
+  border: 1px solid var(--border-subtle);
+  display: block;
+}
+
+.news-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.news-date {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  letter-spacing: 0.03em;
+  margin-bottom: 0.15rem;
+}
+
+.news-text {
+  font-size: 0.93rem;
+  color: var(--text-main);
+  margin: 0;
+}
+
+.news-text a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* 研究テーマカード（写真付き2カラム対応） */
+.research-card {
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 1.5rem 1.7rem;
+  margin-bottom: 1.4rem;
+}
+
+.research-card-main {
+  background-color: var(--bg-soft);
+  border: 1px solid #d1d5db;
+}
+
+.research-card h3 {
+  margin-top: 0.4rem;
+  margin-bottom: 0.7rem;
+  font-size: 1.15rem;
+}
+
+.research-photo img {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid var(--border-subtle);
+  object-fit: cover;
+  display: block;
+}
+
+/* 控えめなタグ */
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.35rem;
+}
+
+.tag-pill {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  padding: 0.16rem 0.6rem;
+  border-radius: 999px;
+  background-color: #eef0f4;
+  color: var(--accent);
+  border: 1px solid var(--border-subtle);
+}
+
+.tag-pill-primary {
+  background-color: #1f2937;
+  color: #ffffff;
+  border-color: #1f2937;
+}
+
+/* プロフィール＆メンバーカード */
 .profile-photo img {
   width: 100%;
-  max-width: 210px;
+  max-width: 200px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
   border-radius: 10px;
   border: 1px solid var(--border-subtle);
 }
 
-/* 論文リスト */
+.member-card {
+  background-color: var(--bg-soft);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 1.3rem 1.5rem;
+  margin-bottom: 1.2rem;
+}
+
+.member-photo img {
+  width: 100%;
+  max-width: 140px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid var(--border-subtle);
+}
+
+/* 研究費・受賞のリスト */
+.info-item {
+  padding: 0.8rem 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.info-item:last-child {
+  border-bottom: none;
+}
+
+.info-title {
+  font-weight: 600;
+  color: #111827;
+}
+
+.info-meta {
+  font-size: 0.87rem;
+  color: var(--text-muted);
+  margin-top: 0.15rem;
+}
+
+/* 論文リスト＆役割バッジ */
+.pub-legend {
+  font-size: 0.83rem;
+  color: var(--text-muted);
+  margin-bottom: 1.2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+}
+
 .pub-item {
   padding: 1rem 0;
   border-bottom: 1px solid var(--border-subtle);
@@ -134,6 +337,41 @@ h2 {
   border-bottom: none;
 }
 
+.pub-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-bottom: 0.3rem;
+}
+
+.role-badge {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  padding: 0.1rem 0.52rem;
+  border-radius: 4px;
+  border: 1px solid var(--border-subtle);
+}
+
+.role-first {
+  background-color: #1f2937;
+  color: #ffffff;
+  border-color: #1f2937;
+}
+
+.role-cofirst {
+  background-color: #e5e7eb;
+  color: #1f2937;
+  border-color: #d1d5db;
+}
+
+.role-cocorr {
+  background-color: #ffffff;
+  color: #334155;
+  border-color: #94a3b8;
+}
+
 .pub-title {
   font-weight: 600;
   color: #111827;
@@ -141,13 +379,13 @@ h2 {
 }
 
 .pub-authors {
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   color: var(--text-muted);
   margin-bottom: 0.2rem;
 }
 
 .pub-journal {
-  font-size: 0.9rem;
+  font-size: 0.88rem;
 }
 
 .pub-journal a {
@@ -155,6 +393,7 @@ h2 {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
 /* アクセスページの地図枠 */
 .map-frame {
   border-radius: 10px;
@@ -162,4 +401,155 @@ h2 {
   border: 1px solid var(--border-subtle);
   background-color: var(--bg-soft);
   line-height: 0;
+}
+
+@media (max-width: 640px) {
+  .news-item {
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+  .news-thumb,
+  .news-thumb img {
+    width: 100%;
+    max-width: 180px;
+    height: 110px;
+  }
+}
+/* SNSのSVGアイコンボタン */
+.social-links {
+  align-items: center;
+}
+
+.social-icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 28px;
+  color: var(--text-muted);
+  background-color: var(--bg-soft);
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  text-decoration: none;
+  transition: all 0.15s ease;
+}
+
+.social-icon-link:hover {
+  color: #111827;
+  border-color: #cbd5e1;
+  background-color: #eef0f4;
+}
+
+/* Quartoの自動連動ニュース（トップ＆Newsページ） */
+.quarto-listing-default .quarto-post {
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 0.9rem 0;
+  margin-bottom: 0;
+  gap: 1.1rem;
+  align-items: flex-start;
+}
+
+.quarto-listing-default .quarto-post:last-child {
+  border-bottom: none;
+}
+
+.quarto-listing-default .quarto-post .thumbnail {
+  flex-basis: 110px;
+  max-width: 110px;
+}
+
+.quarto-listing-default .quarto-post .thumbnail img {
+  border-radius: 7px;
+  border: 1px solid var(--border-subtle);
+  object-fit: cover;
+  width: 110px;
+  height: 76px;
+}
+
+.quarto-listing-default .quarto-post .listing-title {
+  font-size: 0.98rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.quarto-listing-default .quarto-post .listing-description {
+  font-size: 0.87rem;
+  color: var(--text-muted);
+  margin-bottom: 0;
+}
+
+.quarto-listing-default .quarto-post .metadata {
+  flex-basis: 95px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* 論文の [DOI] 後ろのさりげない役割表記 */
+.pub-role-note {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-left: 0.25rem;
+}
+
+/* Collaborators（2カラムのスッキリ配置） */
+.collab-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 0.9rem;
+  margin-top: 1rem;
+}
+
+.collab-item {
+  background-color: var(--bg-soft);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  padding: 0.95rem 1.15rem;
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.collab-item p {
+  margin: 0;
+}
+
+.collab-item em {
+  color: var(--text-muted);
+  font-style: normal;
+  font-size: 0.82rem;
+}
+/* PIプロフィール内の Career & Education 折りたたみパネル */
+.pi-details {
+  margin-top: 1.15rem;
+  background-color: var(--bg-soft);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  padding: 0.7rem 1.05rem;
+}
+
+.pi-details summary {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-main);
+  cursor: pointer;
+  user-select: none;
+}
+
+.pi-cv-list {
+  margin: 0.75rem 0 0.2rem 0;
+  padding-left: 1.15rem;
+  font-size: 0.85rem;
+  line-height: 1.65;
+  color: #374151;
+}
+
+.pi-cv-list li {
+  margin-bottom: 0.35rem;
+}
+
+/* 論文役割表記（さりげない太字） */
+.pub-role-note {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #374151;
+  margin-left: 0.3rem;
 }

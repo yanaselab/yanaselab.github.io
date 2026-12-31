@@ -1,0 +1,12 @@
+---
+title: "Received the Young Investigator Award from the Japan Society of Protistology"
+date: 2026-09-26
+image: ../images/news_award.jpg
+description: "Ryuji received the 2026 Young Investigator Award (奨励賞) and gave an award lecture at the annual meeting."
+---
+
+At the 59th Annual Meeting of the Japan Society of Protistology, Ryuji received the 2026 Young Investigator Award (日本原生生物学会奨励賞) for *"Studies on the morphology, structure, and molecular basis underlying motility, adhesion, and differentiation in protists."*
+
+![](../images/news_award.jpg){width=75%}
+
+* Related page: [People & Awards](../people.qmd)

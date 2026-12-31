@@ -1,0 +1,16 @@
+---
+title: "News"
+listing:
+  contents: news
+  sort: "date desc"
+  type: default
+  fields: [image, date, title, description]
+  image-align: left
+  image-height: 90px
+  date-format: "YYYY.MM.DD"
+  categories: false
+  sort-ui: false
+  filter-ui: false
+---
+
+Short updates from Yanase Lab — new publications, grants, awards, and daily lab highlights.

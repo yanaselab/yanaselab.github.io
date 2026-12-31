@@ -16,6 +16,8 @@ website:
         text: People
       - href: publications.qmd
         text: Publications
+      - href: news.qmd
+        text: News
       - href: join.qmd
         text: Join Us
       - href: access.qmd

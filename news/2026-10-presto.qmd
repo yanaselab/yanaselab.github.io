@@ -1,0 +1,10 @@
+---
+title: "JST PRESTO (さきがけ) project launched"
+date: 2026-10-01
+image: ../images/news_presto.jpg
+description: "Our JST PRESTO project on Trypanosoma cruzi adhesion–differentiation coupling officially started."
+---
+
+Our JST PRESTO (さきがけ) research project on the spatiotemporal control of *Trypanosoma cruzi* adhesion–differentiation coupling in the triatomine vector officially launched in October 2026.
+
+* Related page: [Research](../research.qmd)

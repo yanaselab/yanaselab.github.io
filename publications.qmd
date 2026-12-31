@@ -2,7 +2,7 @@
 title: "Publications"
 ---
 
-A complete and up-to-date list is available on [researchmap](https://researchmap.jp/ryanase).
+A complete list is also available on [Google Scholar](https://scholar.google.com/citations?user=kIX6LIMAAAAJ&hl=en), [ORCID](https://orcid.org/0000-0001-9419-398X), and [researchmap](https://researchmap.jp/ryanase).
 
 ## 2026
 
@@ -13,9 +13,9 @@ A complete and up-to-date list is available on [researchmap](https://researchmap
 </div>
 
 <div class="pub-item">
-<div class="pub-title">Identification of a conserved gene family with an essential role in &lt;i&gt;Leishmania&lt;/i&gt; parasite–insect vector adhesion</div>
+<div class="pub-title">Identification of a conserved gene family with an essential role in <i>Leishmania</i> parasite–insect vector adhesion</div>
 <div class="pub-authors">Barrack O. Owino, <strong>Ryuji Yanase</strong>, Katerina Pruzinova, Helen Farr, Yaimie Lopez, Alan O. Marron, Sue Vaughan, Petr Volf, Jack D. Sunter</div>
-<div class="pub-journal"><em>Proceedings of the National Academy of Sciences</em>, 123(30), 2026 <a href="https://doi.org/10.1073/pnas.2603653123" target="_blank" rel="noopener">[DOI]</a></div>
+<div class="pub-journal"><em>Proceedings of the National Academy of Sciences</em>, 123(30), 2026 <a href="https://doi.org/10.1073/pnas.2603653123" target="_blank" rel="noopener">[DOI]</a> <span class="pub-role-note"><strong>(Co-first author)</strong></span></div>
 </div>
 
 <div class="pub-item">
@@ -27,7 +27,7 @@ A complete and up-to-date list is available on [researchmap](https://researchmap
 <div class="pub-item">
 <div class="pub-title">Plasmodium ARK1 regulates spindle formation during atypical mitosis and forms a divergent chromosomal passenger complex</div>
 <div class="pub-authors">Annu Nagar, <strong>Ryuji Yanase</strong>, Mohammad Zeeshan, David J. P. Ferguson, Steven Abel, Sarah L. Pashley, Akancha Mishra, Anthonius Eze, Edward Rea, Declan Brady, Andrew R. Bottrill, Sue Vaughan, Karine G. Le Roch, David S. Guttery, Anthony A. Holder, Eelco C. Tromer, Pushkar Sharma, Rita Tewari</div>
-<div class="pub-journal"><em>Nature Communications</em>, 2026 <a href="https://doi.org/10.1038/s41467-026-69460-7" target="_blank" rel="noopener">[DOI]</a></div>
+<div class="pub-journal"><em>Nature Communications</em>, 2026 <a href="https://doi.org/10.1038/s41467-026-69460-7" target="_blank" rel="noopener">[DOI]</a> <span class="pub-role-note"><strong>(Co-first author)</strong></span></div>
 </div>
 
 ## 2025
@@ -63,7 +63,7 @@ A complete and up-to-date list is available on [researchmap](https://researchmap
 </div>
 
 <div class="pub-item">
-<div class="pub-title">Divergent &lt;i&gt;Plasmodium&lt;/i&gt; kinases drive MTOC, kinetochore and axoneme organisation in male gametogenesis</div>
+<div class="pub-title">Divergent <i>Plasmodium</i> kinases drive MTOC, kinetochore and axoneme organisation in male gametogenesis</div>
 <div class="pub-authors"><strong>Ryuji Yanase</strong>, Mohammad Zeeshan, David JP Ferguson, Robert Markus, Declan Brady, Andrew R Bottrill, Anthony A Holder, David S Guttery, Rita Tewari</div>
 <div class="pub-journal"><em>Life Science Alliance</em>, 8(6), e202403056, 2025 <a href="https://doi.org/10.26508/lsa.202403056" target="_blank" rel="noopener">[DOI]</a></div>
 </div>
@@ -73,13 +73,13 @@ A complete and up-to-date list is available on [researchmap](https://researchmap
 <div class="pub-item">
 <div class="pub-title">Discovery of essential kinetoplastid-insect adhesion proteins and their function in Leishmania-sand fly interactions</div>
 <div class="pub-authors"><strong>Ryuji Yanase</strong>, Katerina Pruzinova, Barrack O. Owino, Edward Rea, Flávia Moreira-Leite, Atsushi Taniguchi, Shigenori Nonaka, Jovana Sádlová, Barbora Vojtkova, Petr Volf, Jack D. Sunter</div>
-<div class="pub-journal"><em>Nature Communications</em>, 2024 <a href="https://doi.org/10.1038/s41467-024-51291-z" target="_blank" rel="noopener">[DOI]</a></div>
+<div class="pub-journal"><em>Nature Communications</em>, 2024 <a href="https://doi.org/10.1038/s41467-024-51291-z" target="_blank" rel="noopener">[DOI]</a> <span class="pub-role-note"><strong>(Co-corresponding author)</strong></span></div>
 </div>
 
 <div class="pub-item">
 <div class="pub-title">Leishmania profilin interacts with actin through an unusual structural mechanism to control cytoskeletal dynamics in parasites</div>
 <div class="pub-authors">Andrea Vizcaíno-Castillo, Tommi Kotila, Konstantin Kogan, <strong>Ryuji Yanase</strong>, Juna Como, Lina Antenucci, Alphee Michelot, Jack D. Sunter, Pekka Lappalainen</div>
-<div class="pub-journal"><em>Journal of Biological Chemistry</em>, 2024 <a href="https://doi.org/10.1016/j.jbc.2024.105740" target="_blank" rel="noopener">[DOI]</a></div>
+<div class="pub-journal"><em>Journal of Biological Chemistry</em>, 2024 <a href="https://doi.org/10.1016/j.jbc.2024.105740" target="_blank" rel="noopener">[DOI]</a> <span class="pub-role-note"><strong>(Co-first author)</strong></span></div>
 </div>
 
 <div class="pub-item">
@@ -143,5 +143,5 @@ A complete and up-to-date list is available on [researchmap](https://researchmap
 <div class="pub-item">
 <div class="pub-title">The neck deformation of Lacrymaria olor depending upon cell states</div>
 <div class="pub-authors"><strong>Ryuji Yanase</strong>, Yukinori Nishigami, Masatoshi Ichikawa, Tohru Yoshihisa, Seiji Sonobe</div>
-<div class="pub-journal"><em>Journal of Protistology</em>, 2018 <a href="https://doi.org/10.18980/jop.e001" target="_blank" rel="noopener">[DOI]</a></div>
+<div class="pub-journal"><em>Journal of Protistology</em>, 2018 <a href="https://doi.org/10.18980/jop.e001" target="_blank" rel="noopener">[DOI]</a> <span class="pub-role-note"><strong>(Co-first author)</strong></span></div>
 </div>
