@@ -9,7 +9,7 @@ listing:
     page-size: 10
     fields: [image, date, title, description]
     image-align: left
-    image-height: 76px
+    image-height: 50px
     date-format: "YYYY.MM.DD"
     categories: false
     sort-ui: false
@@ -51,7 +51,7 @@ Department of Parasitology, National Institute of Infectious Diseases (NIID), Ja
 :::
 
 ::: {.g-col-12 .g-col-md-6 .hero-photo}
-![](images/hero.jpg)
+![](images/image1-0.jpg)
 :::
 
 ::::

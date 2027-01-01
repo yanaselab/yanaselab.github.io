@@ -29,8 +29,9 @@ Building on our discovery of **Kinetoplastid–Insect Adhesion Proteins (KIAPs)*
 ![](images/Research1.jpg)
 
 ::: {.photo-caption}
-Life cycle of Trypanosoma cruzi
+Life cycle of <i>Trypanosoma cruzi</i>
 :::
+
 :::
 
 ::::
