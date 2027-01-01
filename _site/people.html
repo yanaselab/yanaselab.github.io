@@ -213,7 +213,7 @@ Career &amp; Education
 <div class="member-card">
 <div class="grid" style="align-items: center;">
 <div class="g-col-12 g-col-md-3 member-photo">
-<p><img src="images/member_chiging.jpg" class="img-fluid"></p>
+<!--![](images/member_chiging.jpg)-->
 </div>
 <section id="chiging-tupe-ph.d." class="level3 g-col-12 g-col-md-9">
 <h3 class="anchored" data-anchor-id="chiging-tupe-ph.d.">Chiging Tupe, Ph.D.</h3>
@@ -409,7 +409,7 @@ FY2026 | National Institute of Science and Technology Policy (NISTEP), MEXT
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/yanaselab\.github\.io\/");
+        var filterRegex = new RegExp('/' + window.location.host + '/');
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

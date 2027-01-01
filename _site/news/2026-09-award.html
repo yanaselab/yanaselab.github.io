@@ -176,7 +176,7 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p>At the 59th Annual Meeting of the Japan Society of Protistology, Ryuji received the 2026 Young Investigator Award (日本原生生物学会奨励賞) for <em>“Studies on the morphology, structure, and molecular basis underlying motility, adhesion, and differentiation in protists.”</em></p>
-<p><img src="../images/news_award.jpg" class="img-fluid" style="width:75.0%"></p>
+<!--![](../images/news_award.jpg){width=75%}-->
 <ul>
 <li>Related page: <a href="../people.html">People &amp; Awards</a></li>
 </ul>
@@ -257,7 +257,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/yanaselab\.github\.io\/");
+        var filterRegex = new RegExp('/' + window.location.host + '/');
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

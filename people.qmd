@@ -56,7 +56,7 @@ I am a cell biologist studying how protozoan parasites construct specialized cel
 :::: {.grid style="align-items: center;"}
 
 ::: {.g-col-12 .g-col-md-3 .member-photo}
-![](images/member_chiging.jpg)
+<!--![](images/member_chiging.jpg)-->
 :::
 
 ::: {.g-col-12 .g-col-md-9}

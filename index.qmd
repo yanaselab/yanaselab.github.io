@@ -51,7 +51,7 @@ Department of Parasitology, National Institute of Infectious Diseases (NIID), Ja
 :::
 
 ::: {.g-col-12 .g-col-md-6 .hero-photo}
-![](images/image1-0.jpg)
+![](images/hero.jpg)
 :::
 
 ::::

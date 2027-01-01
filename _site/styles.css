@@ -553,3 +553,18 @@ h2 {
   color: #374151;
   margin-left: 0.3rem;
 }
+CSS
+/* 画像を切り抜かずに高さを左側の文字に合わせる */
+.hero-photo p,
+.hero-photo figure {
+  margin: 0;
+  text-align: center;
+}
+
+.hero-photo img {
+  width: auto;
+  max-width: 100%;
+  max-height: 400px; /* 左側の高さに合わせて 260px〜320px 程度で微調整 */
+  object-fit: contain;
+  margin: 0 auto;
+}
